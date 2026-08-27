@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For My pyari srishti ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Opening Screen -->
+    <section id="home" class="screen">
+        <div class="card">
+            <div class="heart">❤️</div>
+
+            <h1>srishti...</h1>
+
+            <p>
+                Mere paas tere liye ek chhota sa surprise hai.
+            </p>
+
+            <button onclick="startSurprise()">
+                Open Your Surprise ✨
+            </button>
+        </div>
+    </section>
+
+
+    <!-- Question Section -->
+    <section id="questions" class="screen hidden">
+
+        <div class="card">
+
+            <h2 id="questionText">
+                Kya tu ready hai ? 
+            </h2>
+
+            <div class="buttons">
+
+                <button onclick="answerYes()">
+                    YES ❤️
+                </button>
+
+                <button onclick="answerNo()">
+                    NO 😒
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Gift Section -->
+    <section id="gifts" class="screen hidden">
+
+        <div class="card">
+
+            <h1>Okay babu... 🎁</h1>
+
+            <p>
+                Ab apne gifts kholo !
+            </p>
+
+            <div class="gifts">
+
+                <div class="gift" onclick="openGift(1)">
+                    🎁
+                    <span>Gift 1</span>
+                </div>
+
+                <div class="gift" onclick="openGift(2)">
+                    🎁
+                    <span>Gift 2</span>
+                </div>
+
+                <div class="gift" onclick="openGift(3)">
+                    🎁
+                    <span>Gift 3</span>
+                </div>
+
+            </div>
+
+            <p id="giftMessage"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Memories -->
+    <section id="memories" class="screen hidden">
+
+    <div class="images">
+
+        <img src="images/srishti1.jpeg" alt="meri pyari behen">
+        <img src="images/srishti2.jpeg" alt="meri pyari behen">
+        <img src="images/srishti3.jpeg" alt="meri pyari behen">
+        <img src="images/srishti4.jpeg" alt="meri pyari behen">
+        <img src="images/srishti5.jpeg" alt="meri pyari behen">
+
+    </div>
+
+    <button onclick="showLetter()">
+        bas ek Last cheez 💌
+    </button>
+
+</section>
+
+    <!-- Final Letter -->
+    <section id="letter" class="screen hidden">
+
+    <div class="card letter">
+
+        <div class="raksha-title">
+            ✨ Specially For Raksha Bandhan ✨
+        </div>
+
+        <h1>For My pyaari srishti rani!! ❤️</h1>
+
+        <p>
+            Dear bauni srishti,
+        </p>
+
+        <p>
+           Tum wo pehli larki ho jisko ham apne god me khelaye hai
+ 	   aur tum hi meri sabse pyari behen ho, apni nahi but apni se km bhi nhi....
+        </p>
+
+        <p>
+            I am really glad ki meri life mein tum ho. ❤️
+	    thank you for being such a wonderful sister
+        </p>
+
+        <p>
+            Is Raksha Bandhan par bas itna kehna tha —
+            always remember that shishir bhaiya loves you very much.
+        </p>
+
+        <p>
+            I hope humari ye bond aise hi special rahe,
+            aur aane wale time mein aur bhi bahut saari
+            achhi memories banayein. 🫶
+        </p>
+
+        <h2>
+           srishti rani bari sayani jharu pocha lagati hai! 🪢❤️
+        </h2>
+
+        <div class="signature">
+            — From someone who's genuinely lucky to have you as his sister ❤️
+        </div>
+
+    </div>
+
+</section>
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
